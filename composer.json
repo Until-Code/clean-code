@@ -1,0 +1,20 @@
+{
+  "name": "djem/clean-code",
+  "description": "Mini projet PHP orienté objet.",
+  "type": "project",
+  "license": "proprietary",
+  "require": {
+    "php": "^8.3.26"
+  },
+  "autoload": {
+  "psr-4": {
+  "App\\": "src/"
+    }
+  },
+  "scripts": {
+    "serve": "php -S localhost:8080 -t public"
+  }
+}
+
+
+
